@@ -1,0 +1,41 @@
+theme = TokioNight
+macos-titlebar-style = tabs
+background-opacity = 0.9
+background-blur-radius = 20
+font-family = "JetBrainsMono Nerd Font"
+font-size = 16
+working-directory = /Users/asrornomozov/Desktop
+
+# SSH compatibility - xterm-256color deyarli barcha serverda bor
+term = xterm-256color
+
+# Option tugmasini Alt sifatida ishlatish (macOS)
+# SSH'da va terminilda: Alt+F/B (word navigation), Alt+. (oxirgi arg), Alt+D (delete word)
+macos-option-as-alt = true
+
+# Shell integration - cursor shape, sudo, window title
+shell-integration = zsh
+shell-integration-features = cursor,sudo,title
+
+# Text editing convenience
+mouse-hide-while-typing = true
+scrollback-limit = 10000
+
+# Ctrl+Backspace -> oldingi so'zni o'chirish
+keybind = ctrl+backspace=text:\x17
+
+# ⌥+D -> keyingi so'zni o'chirish
+keybind = alt+d=esc:d
+
+# Home/End -> qator boshi / oxiri
+keybind = home=text:\x01
+keybind = end=text:\x05
+
+# Tab boshqaruvi
+keybind = super+t=new_tab
+keybind = super+w=close_surface
+keybind = super+1=goto_tab:1
+keybind = super+2=goto_tab:2
+keybind = super+3=goto_tab:3
+keybind = super+4=goto_tab:4
+keybind = super+5=goto_tab:5
